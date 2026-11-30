@@ -10,8 +10,9 @@ Use this when someone asks what shipped in a repository, or for release notes or
 ## Get the changes
 
 1. Confirm the repository (`owner/repo`) and the period. Default to the last 7 days if none is given.
-2. Use the GitHub tools to list pull requests merged into the default branch in that period. Ignore PRs that were closed without merging.
-3. Skip changes a customer would not notice: CI, lint, tests only, internal refactors, dependency bumps, docs typo fixes. Count how many you skipped.
+2. Use the GitHub tools from the company gateway (find them with `COMPOSIO_SEARCH_TOOLS`, then search pull requests in the repository with merged = true and a date filter). Ignore PRs that were closed without merging.
+3. Do not clone the repository, run git commands or open diffs and file lists. Work from each PR's title and the first lines of its description. One or two tool calls should be enough to list the PRs.
+4. Skip changes a customer would not notice: CI, lint, tests only, internal refactors, dependency bumps, docs typo fixes. Count how many you skipped.
 
 ## Write the notes
 
