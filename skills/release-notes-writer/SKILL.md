@@ -20,6 +20,8 @@ Use exactly this structure:
 ```
 ## <repo> release notes, <start date> to <end date>
 
+**TL;DR:** <one sentence on the most important change for customers>
+
 ### New
 - <one plain sentence per change, written for a customer> (#<PR number>)
 
@@ -37,6 +39,7 @@ Rules:
 - Leave out an empty section rather than writing "None".
 - If a change removes or renames something a customer uses, put it first under a **Breaking** heading above New.
 - Link each PR number to its GitHub URL.
+- The TL;DR names the single change a customer is most likely to care about, in under 25 words.
 
 ## Before you finish
 
